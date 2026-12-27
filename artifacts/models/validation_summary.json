@@ -1,0 +1,366 @@
+{
+  "bootstrap_findings": [
+    {
+      "n": 408,
+      "r": 0.207,
+      "p": 2.4983617346519172e-05,
+      "ci_lo": 0.1017,
+      "ci_hi": 0.303,
+      "label": "ALL: CURV Index -> Game Cutting G"
+    },
+    {
+      "n": 408,
+      "r": 0.1524,
+      "p": 0.002026433473714624,
+      "ci_lo": 0.0528,
+      "ci_hi": 0.2489,
+      "label": "ALL: Unscored Bend (a_cent) -> Game Cutting G"
+    },
+    {
+      "n": 408,
+      "r": 0.149,
+      "p": 0.002554220565392976,
+      "ci_lo": 0.0572,
+      "ci_hi": 0.2372,
+      "label": "ALL: Unscored Braking Power -> Game Braking"
+    },
+    {
+      "n": 408,
+      "r": 0.1376,
+      "p": 0.005362610109200968,
+      "ci_lo": 0.0486,
+      "ci_hi": 0.2246,
+      "label": "ALL: CURV Index -> NFL Snaps/Season"
+    },
+    {
+      "n": 408,
+      "r": 0.1467,
+      "p": 0.002974564448182364,
+      "ci_lo": 0.0286,
+      "ci_hi": 0.2557,
+      "label": "ALL: Combine Propulsion -> NFL Snaps/Season"
+    },
+    {
+      "n": 408,
+      "r": 0.1244,
+      "p": 0.011885324360605002,
+      "ci_lo": 0.0271,
+      "ci_hi": 0.2178,
+      "label": "ALL: Combine Centripetal G -> NFL Snaps/Season"
+    },
+    {
+      "n": 408,
+      "r": -0.0066,
+      "p": 0.8941198866078287,
+      "ci_lo": -0.0922,
+      "ci_hi": 0.077,
+      "label": "ALL: Official NGS Athleticism -> NFL Snaps/Season"
+    },
+    {
+      "n": 408,
+      "r": -0.0024,
+      "p": 0.9612982431327932,
+      "ci_lo": -0.0924,
+      "ci_hi": 0.0845,
+      "label": "ALL: Official 40-Yd Dash -> NFL Snaps/Season"
+    },
+    {
+      "n": 85,
+      "r": 0.298,
+      "p": 0.005599955113069534,
+      "ci_lo": 0.058,
+      "ci_hi": 0.4866,
+      "label": "WR: Route-Break Centripetal G -> YACOE"
+    },
+    {
+      "n": 76,
+      "r": -0.368,
+      "p": 0.001072487425112167,
+      "ci_lo": -0.5534,
+      "ci_hi": -0.1706,
+      "label": "WR: 40-Yd Peak Speed -> YACOE (Trap!)"
+    },
+    {
+      "n": 85,
+      "r": -0.3405,
+      "p": 0.00142740077566457,
+      "ci_lo": -0.4813,
+      "ci_hi": -0.1816,
+      "label": "WR: Official NGS Athleticism -> YACOE (Trap!)"
+    },
+    {
+      "n": 85,
+      "r": 0.2534,
+      "p": 0.019302215291882655,
+      "ci_lo": -0.0068,
+      "ci_hi": 0.4645,
+      "label": "WR: Combine Centripetal G -> YPRR"
+    },
+    {
+      "n": 85,
+      "r": -0.283,
+      "p": 0.008688071717810499,
+      "ci_lo": -0.4575,
+      "ci_hi": -0.064,
+      "label": "WR: Official NGS Athleticism -> YPRR (Trap!)"
+    },
+    {
+      "n": 85,
+      "r": 0.2629,
+      "p": 0.015060902518717487,
+      "ci_lo": 0.0644,
+      "ci_hi": 0.4466,
+      "label": "WR: Gauntlet Speed -> Snaps/Season"
+    },
+    {
+      "n": 103,
+      "r": 0.2569,
+      "p": 0.00881628212558264,
+      "ci_lo": 0.0539,
+      "ci_hi": 0.4517,
+      "label": "OL: Pull-Drill Braking -> Snaps/Season"
+    },
+    {
+      "n": 103,
+      "r": 0.2378,
+      "p": 0.015581892467326802,
+      "ci_lo": 0.0372,
+      "ci_hi": 0.4334,
+      "label": "OL: Pull-Drill Braking -> Starter Rate"
+    },
+    {
+      "n": 103,
+      "r": -0.2072,
+      "p": 0.035737605207460534,
+      "ci_lo": -0.3868,
+      "ci_hi": -0.0242,
+      "label": "OL: Pass-Pro Mirror Speed -> Pressure Allowed"
+    },
+    {
+      "n": 87,
+      "r": 0.2763,
+      "p": 0.009578115703798205,
+      "ci_lo": 0.0921,
+      "ci_hi": 0.434,
+      "label": "OL: Broad Jump -> Peak Pressure Prob (Trap!)"
+    },
+    {
+      "n": 110,
+      "r": 0.2367,
+      "p": 0.012788434982042797,
+      "ci_lo": 0.0816,
+      "ci_hi": 0.3913,
+      "label": "DL/EDGE: Skill-Drill Centripetal G -> Pressure Rate"
+    },
+    {
+      "n": 109,
+      "r": -0.2025,
+      "p": 0.034741200409494535,
+      "ci_lo": -0.3613,
+      "ci_hi": -0.0522,
+      "label": "DL/EDGE: Hoop/Rush Burst -> Time-to-Pressure"
+    },
+    {
+      "n": 110,
+      "r": 0.2772,
+      "p": 0.0033735793560484544,
+      "ci_lo": 0.1101,
+      "ci_hi": 0.425,
+      "label": "DL/EDGE: Hoop/Rush Burst -> Game Cutting G"
+    },
+    {
+      "n": 74,
+      "r": 0.4399,
+      "p": 8.799522805489948e-05,
+      "ci_lo": 0.2294,
+      "ci_hi": 0.6194,
+      "label": "DB: Skill-Drill Centripetal G -> Game Cutting G"
+    },
+    {
+      "n": 74,
+      "r": 0.4325,
+      "p": 0.00011893133303532081,
+      "ci_lo": 0.2375,
+      "ci_hi": 0.6024,
+      "label": "DB: Skill-Drill Centripetal G -> Game Cut Speed"
+    },
+    {
+      "n": 63,
+      "r": -0.2525,
+      "p": 0.0458911740084515,
+      "ci_lo": -0.4848,
+      "ci_hi": 0.0018,
+      "label": "DB: 40-Yd Peak Speed -> Snaps/Season (Trap!)"
+    }
+  ],
+  "temporal_cv": {
+    "WithinPos_Game_Cutting_G_All489": {
+      "n": 489,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": -0.0049,
+        "oof_p": 0.9143077838654537,
+        "oof_r2": -0.0092,
+        "holdout_2025_r": 0.0259
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": 0.1553,
+        "oof_p": 0.0005662992447655123,
+        "oof_r2": 0.0233,
+        "holdout_2025_r": 0.1946
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": 0.1503,
+        "oof_p": 0.0008591086731452624,
+        "oof_r2": 0.021,
+        "holdout_2025_r": 0.1851
+      }
+    },
+    "WithinPos_Game_Braking_All489": {
+      "n": 489,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": -0.0048,
+        "oof_p": 0.9152362012969689,
+        "oof_r2": -0.0097,
+        "holdout_2025_r": -0.0028
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": 0.075,
+        "oof_p": 0.09770862490503004,
+        "oof_r2": 0.0033,
+        "holdout_2025_r": 0.1385
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": 0.0803,
+        "oof_p": 0.07623582091313005,
+        "oof_r2": 0.0026,
+        "holdout_2025_r": 0.0798
+      }
+    },
+    "DraftAdj_Snaps_Over_Exp_All489": {
+      "n": 489,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": -0.015,
+        "oof_p": 0.7410615805832641,
+        "oof_r2": -0.0053,
+        "holdout_2025_r": 0.0059
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": 0.07,
+        "oof_p": 0.12215851491677684,
+        "oof_r2": 0.0041,
+        "holdout_2025_r": 0.059
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": 0.0645,
+        "oof_p": 0.15436501817078893,
+        "oof_r2": 0.001,
+        "holdout_2025_r": 0.0517
+      }
+    },
+    "PureWR_YACOE_n85": {
+      "n": 85,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": 0.0732,
+        "oof_p": 0.5057878282955108,
+        "oof_r2": -0.0136,
+        "holdout_2025_r": 0.3342
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": 0.0138,
+        "oof_p": 0.900256666956699,
+        "oof_r2": -0.0435,
+        "holdout_2025_r": 0.1722
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": 0.1612,
+        "oof_p": 0.14055894032107838,
+        "oof_r2": 0.0087,
+        "holdout_2025_r": 0.3297
+      }
+    },
+    "PureWR_YPRR_n85": {
+      "n": 85,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": -0.1574,
+        "oof_p": 0.15012894535386742,
+        "oof_r2": -0.0683,
+        "holdout_2025_r": -0.1014
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": -0.0345,
+        "oof_p": 0.7537238951055912,
+        "oof_r2": -0.0553,
+        "holdout_2025_r": 0.0677
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": -0.0694,
+        "oof_p": 0.528222320933758,
+        "oof_r2": -0.0923,
+        "holdout_2025_r": 0.012
+      }
+    },
+    "PureOL_Snaps_Over_Exp_n103": {
+      "n": 103,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": -0.1634,
+        "oof_p": 0.0992059688181201,
+        "oof_r2": -0.0448,
+        "holdout_2025_r": -0.2168
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": -0.0845,
+        "oof_p": 0.39609960522322685,
+        "oof_r2": -0.1077,
+        "holdout_2025_r": 0.2463
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": -0.1182,
+        "oof_p": 0.2342768180830951,
+        "oof_r2": -0.143,
+        "holdout_2025_r": 0.0544
+      }
+    },
+    "DL_EDGE_Pressure_Rate_n110": {
+      "n": 110,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": 0.2129,
+        "oof_p": 0.025528871230563084,
+        "oof_r2": 0.012,
+        "holdout_2025_r": 0.0308
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": 0.3531,
+        "oof_p": 0.0001548758888279921,
+        "oof_r2": 0.1069,
+        "holdout_2025_r": 0.1421
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": 0.3076,
+        "oof_p": 0.0010792733225609293,
+        "oof_r2": 0.072,
+        "holdout_2025_r": 0.0539
+      }
+    },
+    "DB_Game_Cutting_G_n74": {
+      "n": 74,
+      "1_Traditional_40_Jumps_NGS": {
+        "oof_r": 0.2635,
+        "oof_p": 0.023332001368982773,
+        "oof_r2": 0.0685,
+        "holdout_2025_r": 0.258
+      },
+      "2_Unscored_Combine_CURV": {
+        "oof_r": 0.1238,
+        "oof_p": 0.2933255559774758,
+        "oof_r2": -0.0811,
+        "holdout_2025_r": 0.4045
+      },
+      "3_Combined_Trad_Plus_CURV": {
+        "oof_r": 0.2484,
+        "oof_p": 0.03286292977025157,
+        "oof_r2": 0.0011,
+        "holdout_2025_r": 0.4477
+      }
+    }
+  }
+}

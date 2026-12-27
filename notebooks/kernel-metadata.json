@@ -1,0 +1,17 @@
+{
+  "id": "zwyuoo/nfl-bdb2027-curvature-dividend",
+  "title": "NFL BDB2027 Curvature Dividend",
+  "code_file": "nfl_bdb2027_curvature_dividend.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [],
+  "competition_sources": [
+    "nfl-big-data-bowl-2027"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
